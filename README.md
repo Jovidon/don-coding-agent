@@ -126,7 +126,7 @@ Low-level file system utilities and command execution.
 ### Running the Agent
 
 ```bash
-npm start
+npm run dev
 ```
 
 This starts an interactive chat session. You can:
